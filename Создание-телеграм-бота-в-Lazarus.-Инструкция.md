@@ -34,6 +34,8 @@ API телеграм ботов - интерфейс (транспортный �
 Обертка, которая инкапсулируют работу API для ботов в телеграм [fp-telegram](https://github.com/Al-Muhandis/fp-telegram). Она сделана так, что ее можно использовать самостоятельно, так и в составе других библиотек, в частности brookframework. В последнем случае, связующим классом будет [brook-telegram](https://github.com/Al-Muhandis/brook-telegram).
 Скачайте их (лучше через svn/git, чтобы своевременно получать обновления).
 Также Вам потребуется [brookframework](https://github.com/silvioprog/brookframework) (Библиотека есть также в составе пакета [fpcdeluxe](http://wiki.freepascal.org/fpcupdeluxe)!)
+
+Библоитека FreePascal реализует методы API (пока далеко не все, но их легко добавить в библиотеку), а также получение обновлений через обработку событий OnRecieve... получения разного типа обновлений. 
 ### Примеры
 Простейший пример [Hello](https://github.com/Al-Muhandis/brook-telegram/blob/master/example/) World приложения (вебхук, brookframework+fp-telegram)
 
