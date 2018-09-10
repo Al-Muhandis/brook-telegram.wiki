@@ -45,7 +45,7 @@ API телеграм ботов - интерфейс (транспортный �
 Если наш сервер уже настроен на работу с fastcgi остаётся залить приложение `helloworld.fcgi` в папку `/cgi-bin/`. В итоге наше приложение будет доступно по определенному публичному адресу `https://sample.com/cgi-bin/helloworld.fcgi`.
 
 ## 2.7 Установка вебхука
-Я назначаю вебхук для нашего бота с помощью метода API setWebhook непосредственно через браузер, к примеру: `https://api.telegram.org/bot<token>/setWebhook?url=https://sample.com/cgi-bin/helloworld.fcgi/<token>/`. В процедуре регистрации TMyAction (наследнике TWebhookAction и TBrookAction) я соответственно [укажу](https://github.com/Al-Muhandis/brook-telegram/blob/master/example/telegramwebhookaction.pas) `TMyAction.Register('/webhook/:token/');`.
+Я назначаю вебхук для нашего бота с помощью метода API setWebhook непосредственно через браузер, к примеру: `https://api.telegram.org/bot<token>/setWebhook?url=https://sample.com/cgi-bin/helloworld.fcgi/<token>/`. В процедуре регистрации TMyAction (наследнике TWebhookAction и TBrookAction) я соответственно [укажу](https://github.com/Al-Muhandis/brook-telegram/blob/master/example/telegramwebhookaction.pas) `TMyAction.Register('/:token/');`.
 
 Можно сделать еще проще и сразу разместить приложение в секретной папке наподобии `/cgi-bin/bla-bla-bla-and-or-token-also/helloworld.fcgi`. Но динамическая проверка токена в самом коде позволит сделать на одном веб-приложении больше одного бота или сделать телеграм бота в том же веб-приложении, что и веб-сайт на данном же фреймворке.
 
